@@ -6,7 +6,6 @@
 
 #[cfg(not(feature = "nosync"))]
 pub use super::super::peripherals::otg_fs_device_v1::Instance;
-pub use super::super::peripherals::otg_fs_device_v1::{RegisterBlock, ResetValues};
 pub use super::super::peripherals::otg_fs_device_v1::{
     DAINT, DAINTMSK, DCFG, DCTL, DIEPCTL0, DIEPCTL1, DIEPCTL2, DIEPCTL3, DIEPEMPMSK, DIEPINT0,
     DIEPINT1, DIEPINT2, DIEPINT3, DIEPMSK, DIEPTSIZ0, DIEPTSIZ1, DIEPTSIZ2, DIEPTSIZ3, DOEPCTL0,
@@ -14,6 +13,7 @@ pub use super::super::peripherals::otg_fs_device_v1::{
     DOEPTSIZ1, DOEPTSIZ2, DOEPTSIZ3, DSTS, DTXFSTS0, DTXFSTS1, DTXFSTS2, DTXFSTS3, DVBUSDIS,
     DVBUSPULSE,
 };
+pub use super::super::peripherals::otg_fs_device_v1::{RegisterBlock, ResetValues};
 
 /// Access functions for the OTG_FS_DEVICE peripheral instance
 pub mod OTG_FS_DEVICE {

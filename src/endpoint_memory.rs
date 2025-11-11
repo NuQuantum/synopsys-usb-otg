@@ -1,6 +1,6 @@
 #![allow(dead_code)]
-use crate::target::{fifo_read_into, UsbRegisters};
 use crate::UsbPeripheral;
+use crate::target::{UsbRegisters, fifo_read_into};
 use core::marker::PhantomData;
 use core::slice;
 use usb_device::{Result, UsbError};

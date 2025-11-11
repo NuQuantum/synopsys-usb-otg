@@ -1,8 +1,8 @@
-use crate::endpoint_memory::{EndpointBuffer, EndpointBufferState};
-use crate::ral::{endpoint0_out, endpoint_in, endpoint_out, modify_reg, read_reg, write_reg};
-use crate::target::{fifo_write, UsbRegisters};
-use crate::transition::EndpointDescriptor;
 use crate::UsbPeripheral;
+use crate::endpoint_memory::{EndpointBuffer, EndpointBufferState};
+use crate::ral::{endpoint_in, endpoint_out, endpoint0_out, modify_reg, read_reg, write_reg};
+use crate::target::{UsbRegisters, fifo_write};
+use crate::transition::EndpointDescriptor;
 use core::cell::RefCell;
 use core::ops::{Deref, DerefMut};
 use critical_section::{CriticalSection, Mutex};

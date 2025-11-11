@@ -6,13 +6,13 @@
 
 #[cfg(not(feature = "nosync"))]
 pub use super::super::peripherals::otg_fs_host::Instance;
-pub use super::super::peripherals::otg_fs_host::{RegisterBlock, ResetValues};
 pub use super::super::peripherals::otg_fs_host::{
     HAINT, HAINTMSK, HCCHAR0, HCCHAR1, HCCHAR2, HCCHAR3, HCCHAR4, HCCHAR5, HCCHAR6, HCCHAR7, HCFG,
     HCINT0, HCINT1, HCINT2, HCINT3, HCINT4, HCINT5, HCINT6, HCINT7, HCINTMSK0, HCINTMSK1,
     HCINTMSK2, HCINTMSK3, HCINTMSK4, HCINTMSK5, HCINTMSK6, HCINTMSK7, HCTSIZ0, HCTSIZ1, HCTSIZ2,
     HCTSIZ3, HCTSIZ4, HCTSIZ5, HCTSIZ6, HCTSIZ7, HFIR, HFNUM, HPRT, HPTXSTS,
 };
+pub use super::super::peripherals::otg_fs_host::{RegisterBlock, ResetValues};
 
 /// Access functions for the OTG_FS_HOST peripheral instance
 pub mod OTG_FS_HOST {
